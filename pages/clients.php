@@ -1,3 +1,9 @@
+<?php
+// Base URL for links
+if (!isset($base)) {
+    $base = dirname(dirname($_SERVER['SCRIPT_NAME'])) . '/';
+}
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -136,7 +142,7 @@
       Contact us today for your next project.
     </p>
 
-    <a href="/contact.php"
+    <a href="<?php echo $base; ?>contact.php"
        class="inline-block bg-white text-blue-700 px-8 py-3 rounded-full font-semibold shadow-lg hover:scale-105 hover:bg-gray-100 transition-all duration-300">
        Get Started →
     </a>

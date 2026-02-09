@@ -1,3 +1,9 @@
+<?php
+// Base URL for links
+if (!isset($base)) {
+    $base = dirname(dirname($_SERVER['SCRIPT_NAME'])) . '/';
+}
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>

@@ -120,7 +120,7 @@ if (!isset($base)) {
             <i class="fas fa-wrench text-3xl text-blue-800 mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">PUF Panel Services</h3>
             <p class="text-gray-600 mb-4">Efficient insulation solutions for cold storage, industrial sheds, warehouses, and prefabricated structures.</p>
-            <a href="/services.php" class="inline-block bg-blue-800 text-white px-4 py-2 rounded-lg font-semibold hover:bg-blue-600 transition-colors">View More</a>
+            <a href="<?php echo $base; ?>services.php" class="inline-block bg-blue-800 text-white px-4 py-2 rounded-lg font-semibold hover:bg-blue-600 transition-colors">View More</a>
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">

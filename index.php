@@ -22,7 +22,7 @@ $path = ltrim($path, '/');
 $path = urldecode($path);
 
 // Handle subdirectory base path
-$base_path = 'ss contruction';
+$base_path = basename(dirname($_SERVER['SCRIPT_NAME']));
 if (strpos($path, $base_path . '/') === 0) {
     $path = substr($path, strlen($base_path) + 1);
 } elseif ($path === $base_path || $path === $base_path . '/') {
@@ -123,7 +123,7 @@ switch ($path) {
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex justify-between items-center h-24">
       <!-- Logo -->
-      <a href="./" class="flex flex-col items-center group">
+      <a href="<?php echo $base; ?>" class="flex flex-col items-center group">
         <img src="https://i.ibb.co/NdjRt7xr/PNG-FILE.png" alt="SS Construction Logo" class="h-20 w-auto transition-transform duration-300 group-hover:scale-110">
       </a>
 

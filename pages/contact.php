@@ -1,3 +1,9 @@
+<?php
+// Base URL for links
+if (!isset($base)) {
+    $base = dirname(dirname($_SERVER['SCRIPT_NAME'])) . '/';
+}
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,7 +14,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body class="min-h-screen bg-white">
-  
+  <?php include '../components/navbar.php'; ?>
 
   <!-- Hero Section -->
   <section class="relative h-[60vh] sm:h-[70vh] lg:h-[77vh] flex items-center justify-center overflow-hidden">
@@ -34,7 +40,7 @@
           <h3 class="text-2xl font-bold text-gray-900 mb-6">Send us a Message</h3>
           <form action="https://formsubmit.co/ssconstructions929@gmail.com" method="POST" class="space-y-6">
             <input type="hidden" name="_subject" value="New Contact Form Submission - SS Construction">
-            <input type="hidden" name="_next" value="http://localhost/ganesh/contact.php?success=1">
+            <input type="hidden" name="_next" value="<?php echo $base; ?>contact.php?success=1">
             <input type="hidden" name="_captcha" value="false">
             <div class="grid md:grid-cols-2 gap-6">
               <div>
