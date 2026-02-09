@@ -1,7 +1,7 @@
 <?php
 // Base URL for links
 if (!isset($base)) {
-    $base = '/ss contruction/';
+    $base = dirname($_SERVER['SCRIPT_NAME']) . '/';
 }
 ?>
 <!DOCTYPE html>

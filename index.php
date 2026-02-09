@@ -30,7 +30,7 @@ if (strpos($path, $base_path . '/') === 0) {
 }
 
 // Detect base URL for links
-$base = '/ss contruction/';
+$base = dirname($_SERVER['SCRIPT_NAME']) . '/';
 
 // Handle different routes
 switch ($path) {
