@@ -1,3 +1,9 @@
+<?php
+// Base URL for links
+if (!isset($base)) {
+    $base = '/';
+}
+?>
 <footer class="relative text-gray-900 overflow-hidden bg-white">
   <div class="relative max-w-7xl mx-auto px-6 py-6 grid grid-cols-2 md:grid-cols-4 gap-8">
     <!-- Company Section -->
@@ -31,14 +37,14 @@
     <div>
       <h4 class="text-lg font-semibold mb-4 border-b border-gray-300 pb-1 text-gray-900">Quick Links</h4>
       <ul class="space-y-2 text-gray-600 text-sm">
-        <li><a href="/" class="hover:text-blue-600 transition">→ Home</a></li>
-        <li><a href="/about.php" class="hover:text-blue-600 transition">→ About</a></li>
-        <li><a href="/services.php" class="hover:text-blue-600 transition">→ Services</a></li>
-        <li><a href="/gallery.php" class="hover:text-blue-600 transition">→ Gallery</a></li>
-        <li><a href="/blog.php" class="hover:text-blue-600 transition">→ Blog</a></li>
-        <li><a href="/contact.php" class="hover:text-blue-600 transition">→ Contact</a></li>
-         <li><a href="/privacy-policy.php" class="hover:text-blue-600 transition">→ Privacy Policy</a></li>
-        <li><a href="/terms-of-service.php" class="hover:text-blue-600 transition">→ Terms of Service</a></li>
+        <li><a href="<?php echo $base; ?>" class="hover:text-blue-600 transition">→ Home</a></li>
+        <li><a href="<?php echo $base; ?>about.php" class="hover:text-blue-600 transition">→ About</a></li>
+        <li><a href="<?php echo $base; ?>services.php" class="hover:text-blue-600 transition">→ Services</a></li>
+        <li><a href="<?php echo $base; ?>gallery.php" class="hover:text-blue-600 transition">→ Gallery</a></li>
+        <li><a href="<?php echo $base; ?>blog.php" class="hover:text-blue-600 transition">→ Blog</a></li>
+        <li><a href="<?php echo $base; ?>contact.php" class="hover:text-blue-600 transition">→ Contact</a></li>
+         <li><a href="<?php echo $base; ?>privacy-policy.php" class="hover:text-blue-600 transition">→ Privacy Policy</a></li>
+        <li><a href="<?php echo $base; ?>terms-of-service.php" class="hover:text-blue-600 transition">→ Terms of Service</a></li>
       </ul>
     </div>
 

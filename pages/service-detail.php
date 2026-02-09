@@ -1,4 +1,10 @@
- <!DOCTYPE html>
+<?php
+// Base URL for links
+if (!isset($base)) {
+    $base = '/ss contruction/';
+}
+?>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -8,7 +14,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body class="min-h-screen bg-white overflow-x-hidden">
-  <?php include '../components/navbar.php'; ?>
+  <?php include __DIR__ . '/../components/navbar.php'; ?>
 
   <?php
   $services = [
@@ -156,7 +162,7 @@
               ?>
             </div>
           </div>
-          <a href="/contact.php" class="inline-flex items-center bg-blue-800 text-white px-6 md:px-8 py-3 rounded-full font-semibold hover:bg-blue-600 transition-colors duration-300 text-sm md:text-base">
+          <a href="<?php echo $base; ?>contact.php" class="inline-flex items-center bg-blue-800 text-white px-6 md:px-8 py-3 rounded-full font-semibold hover:bg-blue-600 transition-colors duration-300 text-sm md:text-base">
             <span>Get Quote</span>
             <i class="fas fa-arrow-right ml-2"></i>
           </a>

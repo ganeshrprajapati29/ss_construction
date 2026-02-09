@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body class="min-h-screen bg-white">
-  <?php include '../components/navbar.php'; ?>
+  
 
   <!-- Hero Section -->
   <section class="relative h-[60vh] sm:h-[70vh] lg:h-[77vh] flex items-center justify-center overflow-hidden">
@@ -156,6 +156,6 @@
       </div>
     </div>
   </section>
-<?php include '../components/footer.php'; ?>
+
 </body>
 </html>

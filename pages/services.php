@@ -1,3 +1,9 @@
+<?php
+// Base URL for links
+if (!isset($base)) {
+    $base = '/ss contruction/';
+}
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,7 +14,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body class="min-h-screen bg-white">
-  <?php include '../components/navbar.php'; ?>
+  <?php include __DIR__ . '/../components/navbar.php'; ?>
 
   <!-- Hero Section -->
   <section class="relative h-[77vh] flex items-center justify-center overflow-hidden">
@@ -36,7 +42,7 @@
             <i class="fas fa-cogs text-3xl text-primary mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">MS Fabrication Services</h3>
             <p class="text-gray-600 mb-4">Durable, precision-engineered mild steel solutions for industrial, commercial, and infrastructure projects.</p>
-            <a href="/service-detail.php?id=ms-fabrication" class="inline-block bg-primary text-black px-4 py-2 rounded-lg font-semibold hover:bg-accent transition-colors">View More</a>
+            <a href="<?php echo $base; ?>service-detail.php?id=ms-fabrication" class="inline-block bg-primary text-black px-4 py-2 rounded-lg font-semibold hover:bg-accent transition-colors">View More</a>
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
@@ -45,7 +51,7 @@
             <i class="fas fa-tools text-3xl text-primary mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">SS Fabrication Services</h3>
             <p class="text-gray-600 mb-4">High-quality stainless steel fabrication for corrosion-resistant and aesthetically refined solutions.</p>
-            <a href="/service-detail.php?id=ss-fabrication" class="inline-block bg-primary text-black px-4 py-2 rounded-lg font-semibold hover:bg-accent transition-colors">View More</a>
+            <a href="<?php echo $base; ?>service-detail.php?id=ss-fabrication" class="inline-block bg-primary text-black px-4 py-2 rounded-lg font-semibold hover:bg-accent transition-colors">View More</a>
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
@@ -54,7 +60,7 @@
             <i class="fas fa-industry text-3xl text-primary mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">Aluminium Fabrication Services</h3>
             <p class="text-gray-600 mb-4">Lightweight, durable aluminium solutions for residential, commercial, and industrial applications.</p>
-            <a href="/service-detail.php?id=aluminium-fabrication" class="inline-block bg-primary text-black px-4 py-2 rounded-lg font-semibold hover:bg-accent transition-colors">View More</a>
+            <a href="<?php echo $base; ?>service-detail.php?id=aluminium-fabrication" class="inline-block bg-primary text-black px-4 py-2 rounded-lg font-semibold hover:bg-accent transition-colors">View More</a>
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
@@ -63,7 +69,7 @@
             <i class="fas fa-shield-alt text-3xl text-primary mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">Porta Cabin Services</h3>
             <p class="text-gray-600 mb-4">Durable, cost-effective portable structures for site offices, guard cabins, and temporary accommodations.</p>
-            <a href="/service-detail.php?id=porta-cabin" class="inline-block bg-primary text-black px-4 py-2 rounded-lg font-semibold hover:bg-accent transition-colors">View More</a>
+            <a href="<?php echo $base; ?>service-detail.php?id=porta-cabin" class="inline-block bg-primary text-black px-4 py-2 rounded-lg font-semibold hover:bg-accent transition-colors">View More</a>
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
@@ -72,7 +78,7 @@
             <i class="fas fa-wrench text-3xl text-primary mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">PUF Panel Services</h3>
             <p class="text-gray-600 mb-4">Efficient insulation solutions for cold storage, industrial sheds, warehouses, and prefabricated structures.</p>
-            <a href="/service-detail.php?id=puf-panel" class="inline-block bg-primary text-black px-4 py-2 rounded-lg font-semibold hover:bg-accent transition-colors">View More</a>
+            <a href="<?php echo $base; ?>service-detail.php?id=puf-panel" class="inline-block bg-primary text-black px-4 py-2 rounded-lg font-semibold hover:bg-accent transition-colors">View More</a>
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
@@ -81,7 +87,7 @@
             <i class="fas fa-robot text-3xl text-primary mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">Tensile Structure Services</h3>
             <p class="text-gray-600 mb-4">Customized tensile structures combining strength, functionality, and contemporary aesthetics.</p>
-            <a href="/service-detail.php?id=tensile-structure" class="inline-block bg-primary text-black px-4 py-2 rounded-lg font-semibold hover:bg-accent transition-colors">View More</a>
+            <a href="<?php echo $base; ?>service-detail.php?id=tensile-structure" class="inline-block bg-primary text-black px-4 py-2 rounded-lg font-semibold hover:bg-accent transition-colors">View More</a>
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
@@ -90,7 +96,7 @@
             <i class="fas fa-cogs text-3xl text-primary mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">Fence Barricades Services</h3>
             <p class="text-gray-600 mb-4">Durable fencing and barricade solutions for safety, security, and controlled access.</p>
-            <a href="/service-detail.php?id=fence-barricades" class="inline-block bg-primary text-black px-4 py-2 rounded-lg font-semibold hover:bg-accent transition-colors">View More</a>
+            <a href="<?php echo $base; ?>service-detail.php?id=fence-barricades" class="inline-block bg-primary text-black px-4 py-2 rounded-lg font-semibold hover:bg-accent transition-colors">View More</a>
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
@@ -99,7 +105,7 @@
             <i class="fas fa-tools text-3xl text-primary mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">Steel Fabrication Services</h3>
             <p class="text-gray-600 mb-4">Robust and precision-engineered steel solutions for industrial and infrastructure projects.</p>
-            <a href="/service-detail.php?id=steel-fabrication" class="inline-block bg-primary text-black px-4 py-2 rounded-lg font-semibold hover:bg-accent transition-colors">View More</a>
+            <a href="<?php echo $base; ?>service-detail.php?id=steel-fabrication" class="inline-block bg-primary text-black px-4 py-2 rounded-lg font-semibold hover:bg-accent transition-colors">View More</a>
           </div>
         </div>
       </div>

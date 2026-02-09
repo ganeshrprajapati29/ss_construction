@@ -1,3 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SS Construction - Expert Fabrication & Construction Services</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="min-h-screen bg-white">
 <?php
 // Entry point for the website - handles routing
 $request_uri = $_SERVER['REQUEST_URI'];
@@ -7,6 +17,20 @@ $path = parse_url($request_uri, PHP_URL_PATH);
 
 // Remove leading slash and any base path if needed
 $path = ltrim($path, '/');
+
+// URL decode the path to handle spaces
+$path = urldecode($path);
+
+// Handle subdirectory base path
+$base_path = 'ss contruction';
+if (strpos($path, $base_path . '/') === 0) {
+    $path = substr($path, strlen($base_path) + 1);
+} elseif ($path === $base_path || $path === $base_path . '/') {
+    $path = '';
+}
+
+// Detect base URL for links
+$base = '/ss contruction/';
 
 // Handle different routes
 switch ($path) {
@@ -99,37 +123,37 @@ switch ($path) {
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex justify-between items-center h-24">
       <!-- Logo -->
-      <a href="/" class="flex flex-col items-center group">
+      <a href="./" class="flex flex-col items-center group">
         <img src="https://i.ibb.co/NdjRt7xr/PNG-FILE.png" alt="SS Construction Logo" class="h-20 w-auto transition-transform duration-300 group-hover:scale-110">
       </a>
 
       <!-- Desktop Menu -->
       <div class="hidden lg:flex items-center space-x-1">
-        <a href="/" class="px-4 py-2 text-base font-medium rounded-lg transition-all duration-300 relative group text-gray-700 hover:text-blue-800">
+        <a href="./" class="px-4 py-2 text-base font-medium rounded-lg transition-all duration-300 relative group text-gray-700 hover:text-blue-800">
           Home
           <span class="absolute bottom-1 left-1/2 transform -translate-x-1/2 h-0.5 bg-blue-800 transition-all duration-300 w-0 group-hover:w-8"></span>
         </a>
-        <a href="/about.php" class="px-4 py-2 text-base font-medium rounded-lg transition-all duration-300 relative group text-gray-700 hover:text-blue-800">
+        <a href="<?php echo $base; ?>about.php" class="px-4 py-2 text-base font-medium rounded-lg transition-all duration-300 relative group text-gray-700 hover:text-blue-800">
           About
           <span class="absolute bottom-1 left-1/2 transform -translate-x-1/2 h-0.5 bg-blue-800 transition-all duration-300 w-0 group-hover:w-8"></span>
         </a>
-        <a href="/services.php" class="px-4 py-2 text-base font-medium rounded-lg transition-all duration-300 relative group text-gray-700 hover:text-blue-800">
+        <a href="<?php echo $base; ?>services.php" class="px-4 py-2 text-base font-medium rounded-lg transition-all duration-300 relative group text-gray-700 hover:text-blue-800">
           Services
           <span class="absolute bottom-1 left-1/2 transform -translate-x-1/2 h-0.5 bg-blue-800 transition-all duration-300 w-0 group-hover:w-8"></span>
         </a>
-        <a href="/gallery.php" class="px-4 py-2 text-base font-medium rounded-lg transition-all duration-300 relative group text-gray-700 hover:text-blue-800">
+        <a href="<?php echo $base; ?>gallery.php" class="px-4 py-2 text-base font-medium rounded-lg transition-all duration-300 relative group text-gray-700 hover:text-blue-800">
           Gallery
           <span class="absolute bottom-1 left-1/2 transform -translate-x-1/2 h-0.5 bg-blue-800 transition-all duration-300 w-0 group-hover:w-8"></span>
         </a>
-        <a href="/blog.php" class="px-4 py-2 text-base font-medium rounded-lg transition-all duration-300 relative group text-gray-700 hover:text-blue-800">
+        <a href="<?php echo $base; ?>blog.php" class="px-4 py-2 text-base font-medium rounded-lg transition-all duration-300 relative group text-gray-700 hover:text-blue-800">
           Blog
           <span class="absolute bottom-1 left-1/2 transform -translate-x-1/2 h-0.5 bg-blue-800 transition-all duration-300 w-0 group-hover:w-8"></span>
         </a>
-        <a href="/clients.php" class="px-4 py-2 text-base font-medium rounded-lg transition-all duration-300 relative group text-gray-700 hover:text-blue-800">
+        <a href="<?php echo $base; ?>clients.php" class="px-4 py-2 text-base font-medium rounded-lg transition-all duration-300 relative group text-gray-700 hover:text-blue-800">
           Clients
           <span class="absolute bottom-1 left-1/2 transform -translate-x-1/2 h-0.5 bg-blue-800 transition-all duration-300 w-0 group-hover:w-8"></span>
         </a>
-        <a href="/contact.php" class="px-4 py-2 text-base font-medium rounded-lg transition-all duration-300 relative group text-gray-700 hover:text-blue-800">
+        <a href="<?php echo $base; ?>contact.php" class="px-4 py-2 text-base font-medium rounded-lg transition-all duration-300 relative group text-gray-700 hover:text-blue-800">
           Contact
           <span class="absolute bottom-1 left-1/2 transform -translate-x-1/2 h-0.5 bg-blue-800 transition-all duration-300 w-0 group-hover:w-8"></span>
         </a>
@@ -150,16 +174,16 @@ switch ($path) {
     </div>
   </div>
 
-  <!-- Mobile Menu -->
-  <div id="mobile-menu" class="lg:hidden bg-white border-t border-gray-200 overflow-hidden hidden">
-    <div class="max-w-7xl mx-auto px-4 py-4 space-y-1">
-      <a href="/" class="block px-4 py-3 rounded-lg text-base font-medium transition-all duration-300 text-gray-700 hover:bg-gray-100">Home</a>
-      <a href="/about.php" class="block px-4 py-3 rounded-lg text-base font-medium transition-all duration-300 text-gray-700 hover:bg-gray-100">About</a>
-      <a href="/services.php" class="block px-4 py-3 rounded-lg text-base font-medium transition-all duration-300 text-gray-700 hover:bg-gray-100">Services</a>
-      <a href="/gallery.php" class="block px-4 py-3 rounded-lg text-base font-medium transition-all duration-300 text-gray-700 hover:bg-gray-100">Gallery</a>
-      <a href="/blog.php" class="block px-4 py-3 rounded-lg text-base font-medium transition-all duration-300 text-gray-700 hover:bg-gray-100">Blog</a>
-      <a href="/clients.php" class="block px-4 py-3 rounded-lg text-base font-medium transition-all duration-300 text-gray-700 hover:bg-gray-100">Clients</a>
-      <a href="/contact.php" class="block px-4 py-3 rounded-lg text-base font-medium transition-all duration-300 text-gray-700 hover:bg-gray-100">Contact</a>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="lg:hidden bg-white border-t border-gray-200 overflow-hidden hidden">
+      <div class="max-w-7xl mx-auto px-4 py-4 space-y-1">
+        <a href="<?php echo $base; ?>" class="block px-4 py-3 rounded-lg text-base font-medium transition-all duration-300 text-gray-700 hover:bg-gray-100">Home</a>
+        <a href="<?php echo $base; ?>about.php" class="block px-4 py-3 rounded-lg text-base font-medium transition-all duration-300 text-gray-700 hover:bg-gray-100">About</a>
+        <a href="<?php echo $base; ?>services.php" class="block px-4 py-3 rounded-lg text-base font-medium transition-all duration-300 text-gray-700 hover:bg-gray-100">Services</a>
+        <a href="<?php echo $base; ?>gallery.php" class="block px-4 py-3 rounded-lg text-base font-medium transition-all duration-300 text-gray-700 hover:bg-gray-100">Gallery</a>
+        <a href="<?php echo $base; ?>blog.php" class="block px-4 py-3 rounded-lg text-base font-medium transition-all duration-300 text-gray-700 hover:bg-gray-100">Blog</a>
+        <a href="<?php echo $base; ?>clients.php" class="block px-4 py-3 rounded-lg text-base font-medium transition-all duration-300 text-gray-700 hover:bg-gray-100">Clients</a>
+        <a href="<?php echo $base; ?>contact.php" class="block px-4 py-3 rounded-lg text-base font-medium transition-all duration-300 text-gray-700 hover:bg-gray-100">Contact</a>
 
       <!-- Mobile Contact Info -->
       <div class="pt-4 mt-4 border-t border-gray-200 space-y-3">
@@ -232,14 +256,14 @@ switch ($path) {
     <div>
       <h4 class="text-lg font-semibold mb-4 border-b border-gray-700 pb-1">Quick Links</h4>
       <ul class="space-y-2 text-gray-400 text-sm">
-        <li><a href="/" class="hover:text-white transition">→ Home</a></li>
-        <li><a href="/about.php" class="hover:text-white transition">→ About</a></li>
-        <li><a href="/services.php" class="hover:text-white transition">→ Services</a></li>
-        <li><a href="/gallery.php" class="hover:text-white transition">→ Gallery</a></li>
-        <li><a href="/blog.php" class="hover:text-white transition">→ Blog</a></li>
-        <li><a href="/contact.php" class="hover:text-white transition">→ Contact</a></li>
-        <li><a href="/privacy-policy.php" class="hover:text-white transition">→ Privacy Policy</a></li>
-        <li><a href="/terms-of-service.php" class="hover:text-white transition">→ Terms of Service</a></li>
+        <li><a href="<?php echo $base; ?>" class="hover:text-white transition">→ Home</a></li>
+        <li><a href="<?php echo $base; ?>about.php" class="hover:text-white transition">→ About</a></li>
+        <li><a href="<?php echo $base; ?>services.php" class="hover:text-white transition">→ Services</a></li>
+        <li><a href="<?php echo $base; ?>gallery.php" class="hover:text-white transition">→ Gallery</a></li>
+        <li><a href="<?php echo $base; ?>blog.php" class="hover:text-white transition">→ Blog</a></li>
+        <li><a href="<?php echo $base; ?>contact.php" class="hover:text-white transition">→ Contact</a></li>
+        <li><a href="<?php echo $base; ?>privacy-policy.php" class="hover:text-white transition">→ Privacy Policy</a></li>
+        <li><a href="<?php echo $base; ?>terms-of-service.php" class="hover:text-white transition">→ Terms of Service</a></li>
       </ul>
     </div>
 
@@ -292,7 +316,7 @@ switch ($path) {
     if (element) {
       element.scrollIntoView({ behavior: 'smooth', block: 'start' });
     } else {
-      window.location.href = '/#enquiry-form';
+      window.location.href = './#enquiry-form';
     }
   }
 </script>

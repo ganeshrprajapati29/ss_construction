@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body class="min-h-screen bg-white overflow-x-hidden">
-  <?php include '../components/navbar.php'; ?>
+ 
 
   <!-- Hero Section -->
   <section class="relative h-[77vh] flex items-center justify-center overflow-hidden">
@@ -64,7 +64,7 @@
             </div>
             <div class="flex items-center justify-between">
               <span class="text-xs md:text-sm text-gray-500">5 min read</span>
-            <a href="/blog-future-of-precision-cnc-machining.php" class="text-primary hover:text-accent font-medium flex items-center transition-colors duration-300 text-sm md:text-base">
+            <a href="<?php echo $base; ?>blog-future-of-precision-cnc-machining.php" class="text-primary hover:text-accent font-medium flex items-center transition-colors duration-300 text-sm md:text-base">
                 Read More
                 <i class="fas fa-arrow-right ml-1"></i>
               </a>
@@ -92,7 +92,7 @@
             </div>
             <div class="flex items-center justify-between">
               <span class="text-xs md:text-sm text-gray-500">4 min read</span>
-              <a href="/blog-sustainable-manufacturing-practices.php" class="text-primary hover:text-accent font-medium flex items-center transition-colors duration-300 text-sm md:text-base">
+            <a href="<?php echo $base; ?>blog-sustainable-manufacturing-practices.php" class="text-primary hover:text-accent font-medium flex items-center transition-colors duration-300 text-sm md:text-base">
                 Read More
                 <i class="fas fa-arrow-right ml-1"></i>
               </a>
@@ -120,7 +120,7 @@
             </div>
             <div class="flex items-center justify-between">
               <span class="text-xs md:text-sm text-gray-500">6 min read</span>
-              <a href="/blog-industry-4-0-automation.php" class="text-primary hover:text-accent font-medium flex items-center transition-colors duration-300 text-sm md:text-base">
+            <a href="<?php echo $base; ?>blog-industry-4-0-automation.php" class="text-primary hover:text-accent font-medium flex items-center transition-colors duration-300 text-sm md:text-base">
                 Read More
                 <i class="fas fa-arrow-right ml-1"></i>
               </a>
@@ -148,7 +148,7 @@
             </div>
             <div class="flex items-center justify-between">
               <span class="text-xs md:text-sm text-gray-500">4 min read</span>
-              <a href="/blog-advanced-welding-techniques.php" class="text-primary hover:text-accent font-medium flex items-center transition-colors duration-300 text-sm md:text-base">
+            <a href="<?php echo $base; ?>blog-advanced-welding-techniques.php" class="text-primary hover:text-accent font-medium flex items-center transition-colors duration-300 text-sm md:text-base">
                 Read More
                 <i class="fas fa-arrow-right ml-1"></i>
               </a>
@@ -204,7 +204,7 @@
             </div>
             <div class="flex items-center justify-between">
               <span class="text-xs md:text-sm text-gray-500">4 min read</span>
-              <a href="/blog-quality-control-in-industrial-production.php" class="text-primary hover:text-accent font-medium flex items-center transition-colors duration-300 text-sm md:text-base">
+            <a href="<?php echo $base; ?>blog-quality-control-in-industrial-production.php" class="text-primary hover:text-accent font-medium flex items-center transition-colors duration-300 text-sm md:text-base">
                 Read More
                 <i class="fas fa-arrow-right ml-1"></i>
               </a>
