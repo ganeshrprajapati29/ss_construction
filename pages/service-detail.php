@@ -10,7 +10,7 @@ if (!isset($base)) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Service Details - SS Construction</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind/3.4.17"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body class="min-h-screen bg-white overflow-x-hidden">
@@ -27,8 +27,8 @@ if (!isset($base)) {
       'features' => ['Precision engineering and fabrication', 'High-quality mild steel materials', 'Custom design and manufacturing', 'Structural integrity testing', 'Corrosion-resistant coatings', 'On-time delivery and installation'],
       'benefits' => ['Cost-effective solutions', 'Durable and long-lasting', 'Customizable to project needs', 'Expert craftsmanship', 'Quality assurance', 'Comprehensive support'],
       'process' => ['Initial consultation and design', 'Material selection and procurement', 'Precision cutting and welding', 'Quality control and testing', 'Surface treatment and finishing', 'Installation and commissioning'],
-      'image' => 'https://5.imimg.com/data5/SELLER/Default/2024/1/374258806/ZK/WB/LF/45887996/ms-fabrication-service.jpg',
-      'gallery' => ['https://5.imimg.com/data5/SELLER/Default/2024/1/374258806/ZK/WB/LF/45887996/ms-fabrication-service.jpg', 'https://rajatfabrication.com/wp-content/uploads/2024/03/3.png', 'https://rajatfabrication.com/wp-content/uploads/2024/03/2_20240226_135708_0000-e1710059020974.png']
+      'image' => 'images/gallery/ms-fabrication-service.jpg',
+      'gallery' => ['images/gallery/ms-fabrication-service.jpg', 'images/gallery/3.png', 'images/gallery/2_20240226_135708_0000-e1710059020974.png']
     ],
     [
       'id' => 'ss-fabrication',
@@ -39,8 +39,8 @@ if (!isset($base)) {
       'features' => ['Corrosion-resistant stainless steel', 'Aesthetic and modern designs', 'Custom fabrication services', 'High durability and strength', 'Precision welding and finishing', 'Versatile applications'],
       'benefits' => ['Long-term corrosion resistance', 'Low maintenance requirements', 'Enhanced aesthetic appeal', 'Strong and reliable structures', 'Customizable designs', 'Professional installation'],
       'process' => ['Design consultation and planning', 'Material sourcing and preparation', 'Precision cutting and shaping', 'Expert welding and assembly', 'Surface polishing and finishing', 'Quality inspection and delivery'],
-      'image' => 'https://rajatfabrication.com/wp-content/uploads/2024/03/2_20240226_135708_0000-e1710059020974.png',
-      'gallery' => ['https://rajatfabrication.com/wp-content/uploads/2024/03/2_20240226_135708_0000-e1710059020974.png', 'https://rajatfabrication.com/wp-content/uploads/2024/03/3.png', 'https://rajatfabrication.com/wp-content/uploads/2024/02/Picsart_24-02-21_13-06-59-791.jpg']
+      'image' => 'images/gallery/2_20240226_135708_0000-e1710059020974.png',
+      'gallery' => ['images/gallery/2_20240226_135708_0000-e1710059020974.png', 'images/gallery/3.png', 'images/gallery/Picsart_24-02-21_13-06-59-791.jpg']
     ],
     [
       'id' => 'aluminium-fabrication',
@@ -51,8 +51,8 @@ if (!isset($base)) {
       'features' => ['Lightweight yet strong materials', 'Corrosion-resistant properties', 'Modern and sleek designs', 'Energy-efficient solutions', 'Custom fabrication options', 'Easy installation and maintenance'],
       'benefits' => ['Reduced structural load', 'Long-lasting durability', 'Aesthetic versatility', 'Cost-effective over time', 'Environmentally friendly', 'Low maintenance costs'],
       'process' => ['Project assessment and design', 'Material selection and procurement', 'Precision cutting and forming', 'Assembly and joining techniques', 'Surface treatment and coating', 'Final installation and testing'],
-      'image' => 'https://www.tfgusa.com/wp-content/uploads/2022/08/aluminum-fabrication-tfg-usa-2.jpg',
-      'gallery' => ['https://www.tfgusa.com/wp-content/uploads/2022/08/aluminum-fabrication-tfg-usa-2.jpg', 'https://rajatfabrication.com/wp-content/uploads/2024/03/3.png', 'https://rajatfabrication.com/wp-content/uploads/2024/03/2_20240226_135708_0000-e1710059020974.png']
+      'image' => 'images/gallery/aluminum-fabrication-tfg-usa-2.jpg',
+      'gallery' => ['images/gallery/aluminum-fabrication-tfg-usa-2.jpg', 'images/gallery/3.png', 'images/gallery/2_20240226_135708_0000-e1710059020974.png']
     ],
     [
       'id' => 'porta-cabin',
@@ -63,8 +63,8 @@ if (!isset($base)) {
       'features' => ['Portable and relocatable designs', 'Quick assembly and installation', 'Customizable interiors', 'Weather-resistant construction', 'Electrical and plumbing integration', 'Cost-effective solutions'],
       'benefits' => ['Rapid deployment', 'Flexible usage options', 'Secure and comfortable', 'Economical alternative', 'Customizable to requirements', 'Durable and long-lasting'],
       'process' => ['Requirement analysis and design', 'Structural fabrication', 'Interior fitting and customization', 'Electrical and plumbing work', 'Quality testing and inspection', 'On-site installation and setup'],
-      'image' => 'https://5.imimg.com/data5/SELLER/Default/2022/1/LY/GC/WK/67049544/115-0936-1-500x500.jpg',
-      'gallery' => ['https://rajatfabrication.com/wp-content/uploads/2024/02/Picsart_24-02-21_13-15-59-543.jpg', 'https://rajatfabrication.com/wp-content/uploads/2024/03/3.png', 'https://rajatfabrication.com/wp-content/uploads/2024/03/2_20240226_135708_0000-e1710059020974.png']
+      'image' => 'images/gallery/115-0936-1-500x500.jpg',
+      'gallery' => ['images/gallery/Picsart_24-02-21_13-15-59-543.jpg', 'images/gallery/3.png', 'images/gallery/2_20240226_135708_0000-e1710059020974.png']
     ],
     [
       'id' => 'puf-panel',
@@ -75,8 +75,8 @@ if (!isset($base)) {
       'features' => ['Superior thermal insulation', 'Lightweight panel construction', 'Air-tight sealing technology', 'Fire-resistant options', 'Quick installation process', 'Energy-efficient solutions'],
       'benefits' => ['Reduced energy costs', 'Temperature control', 'Moisture resistance', 'Structural integrity', 'Fast construction time', 'Long-term durability'],
       'process' => ['Thermal design consultation', 'Panel manufacturing and preparation', 'Structural framework setup', 'Panel installation and sealing', 'Insulation testing and verification', 'Final quality assurance'],
-      'image' => 'https://rajatfabrication.com/wp-content/uploads/2024/02/Picsart_24-02-21_13-13-22-545.jpg',
-      'gallery' => ['https://rajatfabrication.com/wp-content/uploads/2024/02/Picsart_24-02-21_13-13-22-545.jpg', 'https://rajatfabrication.com/wp-content/uploads/2024/03/3.png', 'https://rajatfabrication.com/wp-content/uploads/2024/03/2_20240226_135708_0000-e1710059020974.png']
+      'image' => 'images/gallery/Picsart_24-02-21_13-13-22-545.jpg',
+      'gallery' => ['images/gallery/Picsart_24-02-21_13-13-22-545.jpg', 'images/gallery/3.png', 'images/gallery/2_20240226_135708_0000-e1710059020974.png']
     ],
     [
       'id' => 'tensile-structure',
@@ -87,8 +87,8 @@ if (!isset($base)) {
       'features' => ['Innovative tensile design', 'Weather-resistant materials', 'Aesthetic architectural solutions', 'Flexible and adaptable structures', 'High strength-to-weight ratio', 'Customizable shapes and sizes'],
       'benefits' => ['Modern and attractive design', 'Excellent weather protection', 'Versatile applications', 'Low maintenance requirements', 'Sustainable construction', 'Enhanced functionality'],
       'process' => ['Architectural design and planning', 'Engineering calculations', 'Material procurement and preparation', 'Fabrication of structural elements', 'Tensioning and assembly', 'Final installation and tensioning'],
-      'image' => 'https://rajatfabrication.com/wp-content/uploads/2024/03/3.png',
-      'gallery' => ['https://rajatfabrication.com/wp-content/uploads/2024/03/3.png', 'https://rajatfabrication.com/wp-content/uploads/2024/03/2_20240226_135708_0000-e1710059020974.png', 'https://rajatfabrication.com/wp-content/uploads/2024/02/Picsart_24-02-21_13-06-59-791.jpg']
+      'image' => 'images/gallery/3.png',
+      'gallery' => ['images/gallery/3.png', 'images/gallery/2_20240226_135708_0000-e1710059020974.png', 'images/gallery/Picsart_24-02-21_13-06-59-791.jpg']
     ],
     [
       'id' => 'fence-barricades',
@@ -99,8 +99,8 @@ if (!isset($base)) {
       'features' => ['High-security fencing systems', 'Durable metal construction', 'Customizable designs', 'Quick installation options', 'Weather-resistant materials', 'Various barrier types'],
       'benefits' => ['Enhanced security and safety', 'Long-lasting durability', 'Flexible configuration', 'Cost-effective solutions', 'Professional installation', 'Maintenance-free operation'],
       'process' => ['Site assessment and design', 'Material selection and fabrication', 'Foundation and post installation', 'Panel assembly and mounting', 'Gates and access points setup', 'Final inspection and testing'],
-      'image' => 'https://rajatfabrication.com/wp-content/uploads/2024/03/2_20240226_135708_0000-e1710059020974.png',
-      'gallery' => ['https://rajatfabrication.com/wp-content/uploads/2024/03/2_20240226_135708_0000-e1710059020974.png', 'https://rajatfabrication.com/wp-content/uploads/2024/03/3.png', 'https://rajatfabrication.com/wp-content/uploads/2024/02/Picsart_24-02-21_13-06-59-791.jpg']
+      'image' => 'images/gallery/2_20240226_135708_0000-e1710059020974.png',
+      'gallery' => ['images/gallery/2_20240226_135708_0000-e1710059020974.png', 'images/gallery/3.png', 'images/gallery/Picsart_24-02-21_13-06-59-791.jpg']
     ],
     [
       'id' => 'steel-fabrication',
@@ -111,8 +111,8 @@ if (!isset($base)) {
       'features' => ['Heavy-duty steel construction', 'Precision engineering', 'Custom fabrication services', 'Structural steel expertise', 'Quality welding and assembly', 'Comprehensive project support'],
       'benefits' => ['Superior strength and durability', 'Versatile applications', 'Cost-effective for large projects', 'Professional craftsmanship', 'Timely delivery', 'Expert technical support'],
       'process' => ['Project engineering and design', 'Material procurement and cutting', 'Welding and assembly operations', 'Surface preparation and coating', 'Quality control and inspection', 'Installation and commissioning'],
-      'image' => 'https://rajatfabrication.com/wp-content/uploads/2024/02/Picsart_24-02-21_13-06-59-791.jpg',
-      'gallery' => ['https://rajatfabrication.com/wp-content/uploads/2024/02/Picsart_24-02-21_13-06-59-791.jpg', 'https://rajatfabrication.com/wp-content/uploads/2024/03/3.png', 'https://rajatfabrication.com/wp-content/uploads/2024/03/2_20240226_135708_0000-e1710059020974.png']
+      'image' => 'images/gallery/Picsart_24-02-21_13-06-59-791.jpg',
+      'gallery' => ['images/gallery/Picsart_24-02-21_13-06-59-791.jpg', 'images/gallery/3.png', 'images/gallery/2_20240226_135708_0000-e1710059020974.png']
     ]
   ];
 

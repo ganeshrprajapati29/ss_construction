@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Terms of Service - SS Construction</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind/3.4.17"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body class="min-h-screen bg-white overflow-x-hidden">
@@ -12,7 +12,7 @@
 
   <!-- Hero Section -->
   <section class="relative h-[60vh] sm:h-[70vh] lg:h-[77vh] flex items-center justify-center overflow-hidden">
-    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8ZmFicmljYXRpb258ZW58MHx8MHx8fDA%3D');">
+    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('images/gallery/photo-1558618666-fcd25c85cd64');">
       <div class="absolute inset-0 bg-black bg-opacity-50"></div>
     </div>
     <div class="relative z-10 text-center text-white max-w-4xl mx-auto px-4">

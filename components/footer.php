@@ -10,7 +10,7 @@ if (!isset($base)) {
     <div class="text-center md:text-left">
       <!-- Smaller Logo Card -->
       <div class="bg-gray-100 rounded-xl px-3 py-2 inline-flex flex-col items-center shadow-lg mb-4">
-        <img src="https://i.ibb.co/NdjRt7xr/PNG-FILE.png" alt="SS Construction Logo" class="h-14 w-auto">
+        <img src="images/gallery/PNG-FILE.png" alt="SS Construction Logo" class="h-14 w-auto">
         <h3 class="text-gray-900 font-semibold text-sm mt-1">SS Construction</h3>
       </div>
 

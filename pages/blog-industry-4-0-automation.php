@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Industry 4.0: Automation in Fabrication - SS Construction</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind/3.4.17"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body class="min-h-screen bg-white overflow-x-hidden">
@@ -12,7 +12,7 @@
 
   <!-- Hero Section -->
   <section class="relative pt-32 h-[50vh] sm:h-[60vh] lg:h-[70vh] flex items-center justify-center overflow-hidden">
-    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('https://rajatfabrication.com/wp-content/uploads/2024/02/Picture10-e1709242387516.png');">
+    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('images/gallery/Picture10-e1709242387516.png');">
       <div class="absolute inset-0 bg-black bg-opacity-50"></div>
     </div>
     <div class="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
@@ -28,7 +28,7 @@
         <!-- Main Content -->
         <div class="lg:col-span-2">
           <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-            <img src="https://rajatfabrication.com/wp-content/uploads/2024/02/Picture10-e1709242387516.png" alt="Industry 4.0: Automation in Fabrication" class="w-full h-64 sm:h-80 object-cover">
+            <img src="images/gallery/Picture10-e1709242387516.png" alt="Industry 4.0: Automation in Fabrication" class="w-full h-64 sm:h-80 object-cover">
             <div class="p-6 sm:p-8">
               <div class="flex flex-wrap items-center mb-4 text-sm text-gray-500">
                 <div class="flex items-center mr-4 mb-2">
@@ -81,7 +81,7 @@
             <div class="space-y-4">
               <a href="blog-future-of-precision-cnc-machining.php" class="block group">
                 <div class="flex space-x-3">
-                  <img src="https://rajatfabrication.com/wp-content/uploads/2024/09/inner7-1024x467.jpg" alt="CNC Machining" class="w-16 h-12 object-cover rounded">
+                  <img src="images/gallery/inner7-1024x467.jpg" alt="CNC Machining" class="w-16 h-12 object-cover rounded">
                   <div>
                     <h4 class="text-sm font-semibold text-gray-900 group-hover:text-blue-600 transition-colors">Future of Precision CNC Machining</h4>
                     <p class="text-xs text-gray-500">Jan 15, 2024</p>
@@ -91,7 +91,7 @@
 
               <a href="blog-sustainable-manufacturing-practices.php" class="block group">
                 <div class="flex space-x-3">
-                  <img src="https://rajatfabrication.com/wp-content/uploads/2024/09/pre-engineering-building-services-500x500-1.webp" alt="Sustainable Manufacturing" class="w-16 h-12 object-cover rounded">
+                  <img src="images/gallery/pre-engineering-building-services-500x500-1.webp" alt="Sustainable Manufacturing" class="w-16 h-12 object-cover rounded">
                   <div>
                     <h4 class="text-sm font-semibold text-gray-900 group-hover:text-blue-600 transition-colors">Sustainable Manufacturing Practices</h4>
                     <p class="text-xs text-gray-500">Jan 10, 2024</p>
@@ -101,7 +101,7 @@
 
               <a href="blog-industry-4-0-automation.php" class="block group bg-blue-50 p-2 rounded">
                 <div class="flex space-x-3">
-                  <img src="https://rajatfabrication.com/wp-content/uploads/2024/02/Picture10-e1709242387516.png" alt="Industry 4.0" class="w-16 h-12 object-cover rounded">
+                  <img src="images/gallery/Picture10-e1709242387516.png" alt="Industry 4.0" class="w-16 h-12 object-cover rounded">
                   <div>
                     <h4 class="text-sm font-semibold text-blue-600">Industry 4.0: Automation in Fabrication</h4>
                     <p class="text-xs text-gray-500">Jan 5, 2024</p>
@@ -111,7 +111,7 @@
 
               <a href="blog-advanced-welding-techniques.php" class="block group">
                 <div class="flex space-x-3">
-                  <img src="https://rajatfabrication.com/wp-content/uploads/2024/02/Picture4-1.png" alt="Welding Techniques" class="w-16 h-12 object-cover rounded">
+                  <img src="images/gallery/Picture4-1.png" alt="Welding Techniques" class="w-16 h-12 object-cover rounded">
                   <div>
                     <h4 class="text-sm font-semibold text-gray-900 group-hover:text-blue-600 transition-colors">Advanced Welding Techniques</h4>
                     <p class="text-xs text-gray-500">Dec 28, 2023</p>
@@ -121,7 +121,7 @@
 
               <a href="blog-reducing-waste-in-metal-fabrication.php" class="block group">
                 <div class="flex space-x-3">
-                  <img src="https://rajatfabrication.com/wp-content/uploads/2024/02/Picture2.png" alt="Waste Reduction" class="w-16 h-12 object-cover rounded">
+                  <img src="images/gallery/Picture2.png" alt="Waste Reduction" class="w-16 h-12 object-cover rounded">
                   <div>
                     <h4 class="text-sm font-semibold text-gray-900 group-hover:text-blue-600 transition-colors">Reducing Waste in Metal Fabrication</h4>
                     <p class="text-xs text-gray-500">Dec 20, 2023</p>
@@ -131,7 +131,7 @@
 
               <a href="blog-quality-control-in-industrial-production.php" class="block group">
                 <div class="flex space-x-3">
-                  <img src="https://rajatfabrication.com/wp-content/uploads/2024/03/2.png" alt="Quality Control" class="w-16 h-12 object-cover rounded">
+                  <img src="images/gallery/2.png" alt="Quality Control" class="w-16 h-12 object-cover rounded">
                   <div>
                     <h4 class="text-sm font-semibold text-gray-900 group-hover:text-blue-600 transition-colors">Quality Control in Industrial Production</h4>
                     <p class="text-xs text-gray-500">Dec 15, 2023</p>

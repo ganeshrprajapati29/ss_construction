@@ -10,7 +10,7 @@ if (!isset($base)) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Our Blog - SS Construction</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind/3.4.17"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body class="min-h-screen bg-white overflow-x-hidden">
@@ -18,7 +18,7 @@ if (!isset($base)) {
 
   <!-- Hero Section -->
   <section class="relative h-[77vh] flex items-center justify-center overflow-hidden">
-    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8ZmFicmljYXRpb258ZW58MHx8MHx8fDA%3D');">
+    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('images/gallery/photo-1558618666-fcd25c85cd64');">
       <div class="absolute inset-0 bg-black bg-opacity-50"></div>
     </div>
     <div class="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
@@ -50,7 +50,7 @@ if (!isset($base)) {
       <!-- Blog Posts Grid -->
       <div id="blog-posts" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 mb-12">
         <article class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 post-item" data-category="technology">
-          <img src="https://rajatfabrication.com/wp-content/uploads/2024/09/inner7-1024x467.jpg" alt="The Future of Precision CNC Machining" class="w-full h-40 sm:h-48 object-cover">
+          <img src="images/gallery/inner7-1024x467.jpg" alt="The Future of Precision CNC Machining" class="w-full h-40 sm:h-48 object-cover">
           <div class="p-4 md:p-6">
             <div class="flex items-center mb-3">
               <i class="fas fa-tag text-primary mr-2"></i>
@@ -78,7 +78,7 @@ if (!isset($base)) {
           </div>
         </article>
         <article class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 post-item" data-category="sustainability">
-          <img src="https://rajatfabrication.com/wp-content/uploads/2024/09/pre-engineering-building-services-500x500-1.webp" alt="Sustainable Manufacturing Practices" class="w-full h-40 sm:h-48 object-cover">
+          <img src="images/gallery/pre-engineering-building-services-500x500-1.webp" alt="Sustainable Manufacturing Practices" class="w-full h-40 sm:h-48 object-cover">
           <div class="p-4 md:p-6">
             <div class="flex items-center mb-3">
               <i class="fas fa-tag text-primary mr-2"></i>
@@ -106,7 +106,7 @@ if (!isset($base)) {
           </div>
         </article>
         <article class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 post-item" data-category="industry">
-          <img src="https://rajatfabrication.com/wp-content/uploads/2024/02/Picture10-e1709242387516.png" alt="Industry 4.0: Automation in Fabrication" class="w-full h-40 sm:h-48 object-cover">
+          <img src="images/gallery/Picture10-e1709242387516.png" alt="Industry 4.0: Automation in Fabrication" class="w-full h-40 sm:h-48 object-cover">
           <div class="p-4 md:p-6">
             <div class="flex items-center mb-3">
               <i class="fas fa-tag text-primary mr-2"></i>
@@ -134,7 +134,7 @@ if (!isset($base)) {
           </div>
         </article>
         <article class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 post-item" data-category="technology">
-          <img src="https://rajatfabrication.com/wp-content/uploads/2024/02/Picture4-1.png" alt="Advanced Welding Techniques" class="w-full h-40 sm:h-48 object-cover">
+          <img src="images/gallery/Picture4-1.png" alt="Advanced Welding Techniques" class="w-full h-40 sm:h-48 object-cover">
           <div class="p-4 md:p-6">
             <div class="flex items-center mb-3">
               <i class="fas fa-tag text-primary mr-2"></i>
@@ -162,7 +162,7 @@ if (!isset($base)) {
           </div>
         </article>
         <article class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 post-item" data-category="sustainability">
-          <img src="https://rajatfabrication.com/wp-content/uploads/2024/02/Picture2.png" alt="Reducing Waste in Metal Fabrication" class="w-full h-48 object-cover">
+          <img src="images/gallery/Picture2.png" alt="Reducing Waste in Metal Fabrication" class="w-full h-48 object-cover">
           <div class="p-6">
             <div class="flex items-center mb-3">
               <i class="fas fa-tag text-primary mr-2"></i>
@@ -190,7 +190,7 @@ if (!isset($base)) {
           </div>
         </article>
         <article class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 post-item" data-category="industry">
-          <img src="https://rajatfabrication.com/wp-content/uploads/2024/03/2.png" alt="Quality Control in Industrial Production" class="w-full h-40 sm:h-48 object-cover">
+          <img src="images/gallery/2.png" alt="Quality Control in Industrial Production" class="w-full h-40 sm:h-48 object-cover">
           <div class="p-4 md:p-6">
             <div class="flex items-center mb-3">
               <i class="fas fa-tag text-primary mr-2"></i>

@@ -10,7 +10,7 @@ if (!isset($base)) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Our Services - SS Construction</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind/3.4.17"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body class="min-h-screen bg-white">
@@ -18,7 +18,7 @@ if (!isset($base)) {
 
   <!-- Hero Section -->
   <section class="relative h-[77vh] flex items-center justify-center overflow-hidden">
-    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8ZmFicmljYXRpb258ZW58MHx8MHx8fDA%3D');">
+    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('images/gallery/photo-1558618666-fcd25c85cd64');">
       <div class="absolute inset-0 bg-black bg-opacity-50"></div>
     </div>
     <div class="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
@@ -37,7 +37,7 @@ if (!isset($base)) {
 
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-          <img src="https://5.imimg.com/data5/SELLER/Default/2024/1/374258806/ZK/WB/LF/45887996/ms-fabrication-service.jpg" alt="MS Fabrication" class="w-full h-48 object-cover">
+          <img src="images/gallery/ms-fabrication-service.jpg" alt="MS Fabrication" class="w-full h-48 object-cover">
           <div class="p-6">
             <i class="fas fa-cogs text-3xl text-primary mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">MS Fabrication Services</h3>
@@ -46,7 +46,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-          <img src="https://5.imimg.com/data5/SELLER/Default/2025/9/548566635/US/FK/ID/180913938/ms-steel-fabrication-services-500x500.jpg" alt="SS Fabrication" class="w-full h-48 object-cover">
+          <img src="images/gallery/ms-steel-fabrication-services-500x500.jpg" alt="SS Fabrication" class="w-full h-48 object-cover">
           <div class="p-6">
             <i class="fas fa-tools text-3xl text-primary mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">SS Fabrication Services</h3>
@@ -55,7 +55,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-          <img src="https://www.tfgusa.com/wp-content/uploads/2022/08/aluminum-fabrication-tfg-usa-2.jpg" alt="Aluminium Fabrication" class="w-full h-48 object-cover">
+          <img src="images/gallery/aluminum-fabrication-tfg-usa-2.jpg" alt="Aluminium Fabrication" class="w-full h-48 object-cover">
           <div class="p-6">
             <i class="fas fa-industry text-3xl text-primary mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">Aluminium Fabrication Services</h3>
@@ -64,7 +64,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-          <img src="https://5.imimg.com/data5/SELLER/Default/2022/1/LY/GC/WK/67049544/115-0936-1-500x500.jpg" alt="Porta Cabin" class="w-full h-48 object-cover">
+          <img src="images/gallery/115-0936-1-500x500.jpg" alt="Porta Cabin" class="w-full h-48 object-cover">
           <div class="p-6">
             <i class="fas fa-shield-alt text-3xl text-primary mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">Porta Cabin Services</h3>
@@ -73,7 +73,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-          <img src="https://5.imimg.com/data5/JM/UQ/MY-27278214/puf-roofing-panels-installation-service-500x500.jpg" alt="PUF Panel" class="w-full h-48 object-cover">
+          <img src="images/gallery/puf-roofing-panels-installation-service-500x500.jpg" alt="PUF Panel" class="w-full h-48 object-cover">
           <div class="p-6">
             <i class="fas fa-wrench text-3xl text-primary mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">PUF Panel Services</h3>
@@ -82,7 +82,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-          <img src="https://www.kavyaroofing.com/wp-content/uploads/2025/03/1-durable-roofing-solutions-for-sports-facilities-by-kavya-roofing.webp" alt="Tensile Structure" class="w-full h-48 object-cover">
+          <img src="images/gallery/1-durable-roofing-solutions-for-sports-facilities-by-kavya-roofing.webp" alt="Tensile Structure" class="w-full h-48 object-cover">
           <div class="p-6">
             <i class="fas fa-robot text-3xl text-primary mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">Tensile Structure Services</h3>
@@ -91,7 +91,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-          <img src="https://www.shutterstock.com/image-photo/plastic-metal-temporary-fence-barricade-600nw-2539628271.jpg" alt="Fence Barricades" class="w-full h-48 object-cover">
+          <img src="images/gallery/plastic-metal-temporary-fence-barricade-600nw-2539628271.jpg" alt="Fence Barricades" class="w-full h-48 object-cover">
           <div class="p-6">
             <i class="fas fa-cogs text-3xl text-primary mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">Fence Barricades Services</h3>
@@ -100,7 +100,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-          <img src="https://rajatfabrication.com/wp-content/uploads/2024/10/heavy-steel-fabrication-companies-in-delhi-ncr.jpeg" alt="Steel Fabrication" class="w-full h-48 object-cover">
+          <img src="images/gallery/heavy-steel-fabrication-companies-in-delhi-ncr.jpeg" alt="Steel Fabrication" class="w-full h-48 object-cover">
           <div class="p-6">
             <i class="fas fa-tools text-3xl text-primary mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">Steel Fabrication Services</h3>

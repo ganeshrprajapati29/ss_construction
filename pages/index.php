@@ -8,13 +8,13 @@ if (!isset($base)) {
   <!-- Hero Section -->
   <section class="relative h-[97vh] pt-20 flex items-center justify-center overflow-hidden">
     <!-- Carousel Background Images -->
-    <div id="hero-bg-0" class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-100 transition-opacity duration-1000" style="background-image: url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8ZmFicmljYXRpb258ZW58MHx8MHx8fDA%3D');">
+    <div id="hero-bg-0" class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-100 transition-opacity duration-1000" style="background-image: url('images/gallery/ms-fabrication-service.jpg');">
       <div class="absolute inset-0 bg-black bg-opacity-50"></div>
     </div>
-    <div id="hero-bg-1" class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-0 transition-opacity duration-1000" style="background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8ZmFicmljYXRpb258ZW58MHx8MHx8fDA%3D');">
+    <div id="hero-bg-1" class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-0 transition-opacity duration-1000" style="background-image: url('images/gallery/2_20240226_135708_0000-e1710059020974.png');">
       <div class="absolute inset-0 bg-black bg-opacity-50"></div>
     </div>
-    <div id="hero-bg-2" class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-0 transition-opacity duration-1000" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8ZmFicmljYXRpb258ZW58MHx8MHx8fDA%3D');">
+    <div id="hero-bg-2" class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-0 transition-opacity duration-1000" style="background-image: url('images/gallery/Picsart_24-02-21_13-06-59-791.jpg');">
       <div class="absolute inset-0 bg-black bg-opacity-50"></div>
     </div>
 
@@ -67,7 +67,7 @@ if (!isset($base)) {
           </p>
         </div>
         <div>
-          <img src="https://homefirstindia.com/app/uploads/2020/09/construction-2.jpg" alt="Fabrication workshop" class="rounded-lg shadow-lg">
+          <img src="images/gallery/construction-2.jpg" alt="Fabrication workshop" class="rounded-lg shadow-lg">
         </div>
       </div>
     </div>
@@ -79,7 +79,7 @@ if (!isset($base)) {
       <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">Our Services</h2>
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-12">
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-          <img src="https://5.imimg.com/data5/SELLER/Default/2024/1/374258806/ZK/WB/LF/45887996/ms-fabrication-service.jpg" alt="MS Fabrication" class="w-full h-48 object-cover">
+          <img src="images/gallery/ms-fabrication-service.jpg" alt="MS Fabrication" class="w-full h-48 object-cover">
           <div class="p-6">
             <i class="fas fa-cogs text-3xl text-blue-800 mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">MS Fabrication Services</h3>
@@ -88,7 +88,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-          <img src="https://5.imimg.com/data5/SELLER/Default/2025/9/548566635/US/FK/ID/180913938/ms-steel-fabrication-services-500x500.jpg" alt="SS Fabrication" class="w-full h-48 object-cover">
+          <img src="images/gallery/ms-steel-fabrication-services-500x500.jpg" alt="SS Fabrication" class="w-full h-48 object-cover">
           <div class="p-6">
             <i class="fas fa-tools text-3xl text-blue-800 mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">SS Fabrication Services</h3>
@@ -97,7 +97,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-          <img src="https://www.tfgusa.com/wp-content/uploads/2022/08/aluminum-fabrication-tfg-usa-2.jpg" alt="Aluminium Fabrication" class="w-full h-48 object-cover">
+          <img src="images/gallery/aluminum-fabrication-tfg-usa-2.jpg" alt="Aluminium Fabrication" class="w-full h-48 object-cover">
           <div class="p-6">
             <i class="fas fa-industry text-3xl text-blue-800 mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">Aluminium Fabrication Services</h3>
@@ -106,7 +106,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-          <img src="https://5.imimg.com/data5/SELLER/Default/2022/1/LY/GC/WK/67049544/115-0936-1-500x500.jpg" alt="Porta Cabin" class="w-full h-48 object-cover">
+          <img src="images/gallery/115-0936-1-500x500.jpg" alt="Porta Cabin" class="w-full h-48 object-cover">
           <div class="p-6">
             <i class="fas fa-shield-alt text-3xl text-blue-800 mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">Porta Cabin Services</h3>
@@ -115,7 +115,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-          <img src="https://5.imimg.com/data5/JM/UQ/MY-27278214/puf-roofing-panels-installation-service-500x500.jpg" alt="PUF Panel" class="w-full h-48 object-cover">
+          <img src="images/gallery/puf-roofing-panels-installation-service-500x500.jpg" alt="PUF Panel" class="w-full h-48 object-cover">
           <div class="p-6">
             <i class="fas fa-wrench text-3xl text-blue-800 mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">PUF Panel Services</h3>
@@ -124,7 +124,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-          <img src="https://www.kavyaroofing.com/wp-content/uploads/2025/03/1-durable-roofing-solutions-for-sports-facilities-by-kavya-roofing.webp" alt="Tensile Structure" class="w-full h-48 object-cover">
+          <img src="images/gallery/1-durable-roofing-solutions-for-sports-facilities-by-kavya-roofing.webp" alt="Tensile Structure" class="w-full h-48 object-cover">
           <div class="p-6">
             <i class="fas fa-robot text-3xl text-blue-800 mb-4"></i>
             <h3 class="text-xl font-bold text-gray-900 mb-2">Tensile Structure Services</h3>

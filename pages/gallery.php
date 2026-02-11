@@ -10,7 +10,7 @@ if (!isset($base)) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Our Gallery - SS Construction</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind/3.4.17"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body class="min-h-screen bg-white">
@@ -18,7 +18,7 @@ if (!isset($base)) {
 
   <!-- Hero Section -->
   <section class="relative h-[60vh] sm:h-[70vh] lg:h-[77vh] flex items-center justify-center overflow-hidden">
-    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('https://www.shutterstock.com/image-photo/construction-engineer-civil-team-work-600nw-2140542901.jpg');">
+    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('images/gallery/construction-engineer-civil-team-work-600nw-2140542901.jpg');">
       <div class="absolute inset-0 bg-black bg-opacity-50"></div>
     </div>
     <div class="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
@@ -62,7 +62,7 @@ if (!isset($base)) {
       <!-- Gallery Grid -->
       <div id="gallery-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer image-item" data-category="fabrication" data-title="Fabrication Work">
-          <img src="https://rajatfabrication.com/wp-content/uploads/2024/02/Picsart_24-02-21_13-06-59-791.jpg" alt="Fabrication Work" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+          <img src="images/gallery/Picsart_24-02-21_13-06-59-791.jpg" alt="Fabrication Work" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
           <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-center justify-center">
             <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
               <h3 class="text-xl font-semibold mb-2">Fabrication Work</h3>
@@ -71,7 +71,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer image-item" data-category="machinery" data-title="Industrial Equipment">
-          <img src="https://rajatfabrication.com/wp-content/uploads/2024/02/Picsart_24-02-21_13-15-59-543.jpg" alt="Industrial Equipment" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+          <img src="images/gallery/Picsart_24-02-21_13-15-59-543.jpg" alt="Industrial Equipment" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
           <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-center justify-center">
             <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
               <h3 class="text-xl font-semibold mb-2">Industrial Equipment</h3>
@@ -80,7 +80,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer image-item" data-category="welding" data-title="Welding Techniques">
-          <img src="https://rajatfabrication.com/wp-content/uploads/2024/02/Picsart_24-02-21_13-13-22-545.jpg" alt="Welding Techniques" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+          <img src="images/gallery/Picsart_24-02-21_13-13-22-545.jpg" alt="Welding Techniques" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
           <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-center justify-center">
             <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
               <h3 class="text-xl font-semibold mb-2">Welding Techniques</h3>
@@ -89,7 +89,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer image-item" data-category="assembly" data-title="Assembly Work">
-          <img src="https://rajatfabrication.com/wp-content/uploads/2024/03/3.png" alt="Assembly Work" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+          <img src="images/gallery/3.png" alt="Assembly Work" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
           <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-center justify-center">
             <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
               <h3 class="text-xl font-semibold mb-2">Assembly Work</h3>
@@ -98,7 +98,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer image-item" data-category="fabrication" data-title="Custom Fabrication">
-          <img src="https://rajatfabrication.com/wp-content/uploads/2024/03/2_20240226_135708_0000-e1710059020974.png" alt="Custom Fabrication" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+          <img src="images/gallery/2_20240226_135708_0000-e1710059020974.png" alt="Custom Fabrication" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
           <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-center justify-center">
             <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
               <h3 class="text-xl font-semibold mb-2">Custom Fabrication</h3>
@@ -107,7 +107,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer image-item" data-category="machinery" data-title="Production Line">
-          <img src="https://rajatfabrication.com/wp-content/uploads/2024/03/2.png" alt="Production Line" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+          <img src="images/gallery/2.png" alt="Production Line" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
           <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-center justify-center">
             <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
               <h3 class="text-xl font-semibold mb-2">Production Line</h3>
@@ -116,7 +116,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer image-item" data-category="welding" data-title="Structural Welding">
-          <img src="https://rajatfabrication.com/wp-content/uploads/2024/02/Picture2.png" alt="Structural Welding" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+          <img src="images/gallery/Picture2.png" alt="Structural Welding" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
           <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-center justify-center">
             <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
               <h3 class="text-xl font-semibold mb-2">Structural Welding</h3>
@@ -125,7 +125,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer image-item" data-category="assembly" data-title="Precision Assembly">
-          <img src="https://rajatfabrication.com/wp-content/uploads/2024/02/Picture4-1.png" alt="Precision Assembly" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+          <img src="images/gallery/Picture4-1.png" alt="Precision Assembly" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
           <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-center justify-center">
             <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
               <h3 class="text-xl font-semibold mb-2">Precision Assembly</h3>
@@ -134,7 +134,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer image-item" data-category="fabrication" data-title="Sheet Metal Work">
-          <img src="https://rajatfabrication.com/wp-content/uploads/2024/02/Picture10-e1709242387516.png" alt="Sheet Metal Work" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+          <img src="images/gallery/Picture10-e1709242387516.png" alt="Sheet Metal Work" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
           <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-center justify-center">
             <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
               <h3 class="text-xl font-semibold mb-2">Sheet Metal Work</h3>
@@ -143,7 +143,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer image-item" data-category="machinery" data-title="Industrial Machinery">
-          <img src="https://rajatfabrication.com/wp-content/uploads/2024/09/inner7-1024x467.jpg" alt="Industrial Machinery" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+          <img src="images/gallery/inner7-1024x467.jpg" alt="Industrial Machinery" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
           <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-center justify-center">
             <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
               <h3 class="text-xl font-semibold mb-2">Industrial Machinery</h3>
@@ -152,7 +152,7 @@ if (!isset($base)) {
           </div>
         </div>
         <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer image-item" data-category="services" data-title="Building Services">
-          <img src="https://rajatfabrication.com/wp-content/uploads/2024/09/pre-engineering-building-services-500x500-1.webp" alt="Building Services" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+          <img src="images/gallery/pre-engineering-building-services-500x500-1.webp" alt="Building Services" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
           <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-center justify-center">
             <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
               <h3 class="text-xl font-semibold mb-2">Building Services</h3>

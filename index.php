@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SS Construction - Expert Fabrication & Construction Services</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind/3.4.17"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body class="min-h-screen bg-white">
@@ -124,7 +124,7 @@ switch ($path) {
     <div class="flex justify-between items-center h-24">
       <!-- Logo -->
       <a href="<?php echo $base; ?>" class="flex flex-col items-center group">
-        <img src="https://i.ibb.co/NdjRt7xr/PNG-FILE.png" alt="SS Construction Logo" class="h-20 w-auto transition-transform duration-300 group-hover:scale-110">
+        <img src="images/gallery/PNG-FILE.png" alt="SS Construction Logo" class="h-20 w-auto transition-transform duration-300 group-hover:scale-110">
       </a>
 
       <!-- Desktop Menu -->
@@ -229,7 +229,7 @@ switch ($path) {
     <div class="text-center md:text-left">
       <!-- Smaller Logo Card -->
       <div class="bg-white/95 rounded-xl px-3 py-2 inline-flex flex-col items-center shadow-lg mb-4">
-        <img src="https://i.ibb.co/NdjRt7xr/PNG-FILE.png" alt="SS Construction Logo" class="h-14 w-auto">
+        <img src="images/gallery/PNG-FILE.png" alt="SS Construction Logo" class="h-14 w-auto">
         <h3 class="text-gray-900 font-semibold text-sm mt-1">SS Construction</h3>
       </div>
 

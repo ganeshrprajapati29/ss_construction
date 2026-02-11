@@ -10,7 +10,7 @@ if (!isset($base)) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About SS Construction - Leading Fabrication Services in NCR</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind/3.4.17"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body class="min-h-screen bg-white">
@@ -18,7 +18,7 @@ if (!isset($base)) {
 
   <!-- Hero Section -->
   <section class="relative h-[60vh] sm:h-[70vh] lg:h-[77vh] flex items-center justify-center overflow-hidden">
-    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8ZmFicmljYXRpb258ZW58MHx8MHx8fDA%3D');">
+    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('images/gallery/photo-1504307651254-35680f356dfd');">
       <div class="absolute inset-0 bg-black bg-opacity-50"></div>
     </div>
     <div class="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
@@ -52,7 +52,7 @@ if (!isset($base)) {
             </div>
           </div>
           <div>
-            <img src="https://etimg.etb2bimg.com/photo/112152614.cms" alt="SS Construction" class="w-full h-80 object-cover rounded-xl shadow-lg">
+            <img src="images/gallery/112152614.cms" alt="SS Construction" class="w-full h-80 object-cover rounded-xl shadow-lg">
           </div>
         </div>
       </div>
@@ -61,7 +61,7 @@ if (!isset($base)) {
       <div class="mb-20 bg-gray-50 py-16">
         <div class="grid md:grid-cols-2 gap-12 items-center">
           <div>
-            <img src="https://ipshan.com/wp-content/uploads/2021/11/ipshan-mission.png" alt="Our Mission" class="w-full h-80 object-cover rounded-xl shadow-lg">
+            <img src="images/gallery/ipshan-mission.png" alt="Our Mission" class="w-full h-80 object-cover rounded-xl shadow-lg">
           </div>
           <div>
             <div class="bg-white p-8 rounded-xl shadow-lg">
@@ -92,7 +92,7 @@ if (!isset($base)) {
             </div>
           </div>
           <div>
-            <img src="https://www.worldconstructiontoday.com/wp-content/uploads/news/12504/Computer-Vision.jpg" alt="Our Vision" class="w-full h-80 object-cover rounded-xl shadow-lg">
+            <img src="images/gallery/Computer-Vision.jpg" alt="Our Vision" class="w-full h-80 object-cover rounded-xl shadow-lg">
           </div>
         </div>
       </div>

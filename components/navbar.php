@@ -17,7 +17,7 @@
     <div class="flex justify-between items-center h-24">
       <!-- Logo -->
       <a href="<?php echo $base; ?>" class="flex flex-col items-center group">
-        <img src="https://i.ibb.co/NdjRt7xr/PNG-FILE.png" alt="SS Construction Logo" class="h-20 w-auto transition-transform duration-300 group-hover:scale-110">
+        <img src="images/gallery/PNG-FILE.png" alt="SS Construction Logo" class="h-20 w-auto transition-transform duration-300 group-hover:scale-110">
       </a>
 
       <!-- Desktop Menu -->

@@ -10,7 +10,7 @@ if (!isset($base)) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Our Clients - SS Construction</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind/3.4.17"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
   <style>
     @keyframes scroll {
@@ -27,7 +27,7 @@ if (!isset($base)) {
 
   <!-- Hero Section -->
   <section class="relative h-[60vh] sm:h-[70vh] lg:h-[77vh] flex items-center justify-center overflow-hidden">
-    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y2xpZW50c3xlbnwwfHwwfHx8MA%3D%3D');">
+    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('images/gallery/photo-1552664730-d307ca884978');">
       <div class="absolute inset-0 bg-black bg-opacity-50"></div>
     </div>
     <div class="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
@@ -46,25 +46,25 @@ if (!isset($base)) {
         <div class="flex animate-scroll">
           <!-- Duplicate the logos for seamless scrolling -->
           <div class="flex space-x-8 min-w-max">
-            <img src="https://1000logos.net/wp-content/uploads/2020/06/Bajaj-Logo.png" alt="Partner 1" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCBzIRLX5yiKMNBU6haRHPFNzaSE4iTat5Fg&s" alt="Partner 2" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuJ3ypQHIn2p-W5-GPJZ3nZeDXoGriCSUojw&s" alt="Partner 3" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
-            <img src="https://static.startuptalky.com/2021/05/Ambuja-Cement-startuptalky.jpg" alt="Partner 4" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
-            <img src="https://1000logos.net/wp-content/uploads/2020/06/Bajaj-Logo.png" alt="Partner 5" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCBzIRLX5yiKMNBU6haRHPFNzaSE4iTat5Fg&s" alt="Partner 6" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuJ3ypQHIn2p-W5-GPJZ3nZeDXoGriCSUojw&s" alt="Partner 7" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
-            <img src="https://static.startuptalky.com/2021/05/Ambuja-Cement-startuptalky.jpg" alt="Partner 8" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
+            <img src="images/gallery/Bajaj-Logo.png" alt="Partner 1" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
+            <img src="images/gallery/partner2.png" alt="Partner 2" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
+            <img src="images/gallery/partner3.png" alt="Partner 3" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
+            <img src="images/gallery/Ambuja-Cement-startuptalky.jpg" alt="Partner 4" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
+            <img src="images/gallery/Bajaj-Logo.png" alt="Partner 5" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
+            <img src="images/gallery/partner2.png" alt="Partner 6" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
+            <img src="images/gallery/partner3.png" alt="Partner 7" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
+            <img src="images/gallery/Ambuja-Cement-startuptalky.jpg" alt="Partner 8" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
           </div>
           <!-- Duplicate for seamless loop -->
           <div class="flex space-x-8 min-w-max">
-            <img src="https://1000logos.net/wp-content/uploads/2020/06/Bajaj-Logo.png" alt="Partner 1" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCBzIRLX5yiKMNBU6haRHPFNzaSE4iTat5Fg&s" alt="Partner 2" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuJ3ypQHIn2p-W5-GPJZ3nZeDXoGriCSUojw&s" alt="Partner 3" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
-            <img src="https://static.startuptalky.com/2021/05/Ambuja-Cement-startuptalky.jpg" alt="Partner 4" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
-            <img src="https://1000logos.net/wp-content/uploads/2020/06/Bajaj-Logo.png" alt="Partner 5" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCBzIRLX5yiKMNBU6haRHPFNzaSE4iTat5Fg&s" alt="Partner 6" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuJ3ypQHIn2p-W5-GPJZ3nZeDXoGriCSUojw&s" alt="Partner 7" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
-            <img src="https://static.startuptalky.com/2021/05/Ambuja-Cement-startuptalky.jpg" alt="Partner 8" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
+            <img src="images/gallery/Bajaj-Logo.png" alt="Partner 1" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
+            <img src="images/gallery/partner2.png" alt="Partner 2" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
+            <img src="images/gallery/partner3.png" alt="Partner 3" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
+            <img src="images/gallery/Ambuja-Cement-startuptalky.jpg" alt="Partner 4" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
+            <img src="images/gallery/Bajaj-Logo.png" alt="Partner 5" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
+            <img src="images/gallery/partner2.png" alt="Partner 6" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
+            <img src="images/gallery/partner3.png" alt="Partner 7" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
+            <img src="images/gallery/Ambuja-Cement-startuptalky.jpg" alt="Partner 8" class="h-16 w-auto opacity-70 hover:opacity-100 transition-opacity duration-300">
           </div>
         </div>
       </div>

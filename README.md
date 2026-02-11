@@ -131,7 +131,10 @@ ss-construction/
 ├── process_form.php          # Form processing script
 ├── .htaccess                 # Apache configuration
 ├── README.md                 # Project documentation
-├── TODO.md                   # Development tasks
+├── tailwind/
+│   └── 3.4.17                # Tailwind CSS CDN version
+├── images/
+│   └── gallery/              # Project gallery images
 ├── components/
 │   ├── navbar.php           # Navigation component
 │   └── footer.php           # Footer component
@@ -190,8 +193,8 @@ All rights reserved. Unauthorized copying, modification, or distribution is proh
 **SS Construction**
 - **Address**: D-59 Lodgy Industrial Park, Bhovapur, Reliance Road, Hapur, UP, India
 - **Office**: 162 Gopal Nagar, Opp Hapur More Gurudwara, Ghaziabad, UP, India
-- **Phone**: +91 99108 93764
-- **Email**: ssconstructions929@gmail.com
+- **Phone**: +91 9811225893
+- **Email**: rajatfibreglass@gmail.com
 - **Website**: [www.ssconstruction.com](https://www.ssconstruction.com)
 
 ### Technical Support
